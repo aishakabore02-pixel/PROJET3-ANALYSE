@@ -1,0 +1,7 @@
+Dataset: tests/data_small.csv
+Budget: 500000 F CFA
+Expected best combination (order irrelevant): G, E, H
+Expected total cost: 500000.00 F CFA
+Expected total profit: 96800.00 F CFA
+Expected total return: 19.36%
+Notes: Both brute-force and greedy should select G (300k, 20%), E (90k, 25%), H (110k, 13%).
